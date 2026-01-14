@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About KIMEKAM - Ayurvedic Beauty</title>
+    <meta name="description" content="Our story: Ancient Ayurveda meets modern innovation.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-green-50 to-brown-50 text-gray-800 font-inter">
+    <!-- Navigation (same as index.html) -->
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-green-700 font-playfair">KIMEKAM</a>
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="index.html" class="hover:text-gold-500 transition">Home</a></li>
+                <li><a href="about.html" class="hover:text-gold-500 transition">About</a></li>
+                <li><a href="product.html" class="hover:text-gold-500 transition">Products</a></li>
+                <li><a href="contact.html" class="hover:text-gold-500 transition">Contact</a></li>
+            </ul>
+            <button class="md:hidden" onclick="toggleMenu()">☰</button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white/90 backdrop-blur-md">
+            <ul class="px-4 py-4 space-y-2">
+                <li><a href="index.html" class="block">Home</a></li>
+                <li><a href="about.html" class="block">About</a></li>
+                <li><a href="product.html" class="block">Products</a></li>
+                <li><a href="contact.html" class="block">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero/About Intro -->
+    <section class="pt-24 pb-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-5xl font-playfair font-bold text-green-800 mb-4">Our Story</h1>
+            <p class="text-xl text-brown-600">Where ancient Ayurveda embraces futuristic technology for timeless beauty.</p>
+        </div>
+    </section>
+
+    <!-- Scroll-Reveal Sections -->
+    <section class="py-16 px-4">
+        <div class="max-w-4xl mx-auto">
+            <div class="reveal-section mb-16">
+                <h2 class="text-3xl font-playfair mb-4">Ancient Roots</h2>
+                <p class="text-lg">KIMEKAM draws from 5,000 years of Ayurvedic wisdom, focusing on natural balance and holistic wellness.</p>
+            </div>
+            <div class="reveal-section mb-16">
+                <h2 class="text-3xl font-playfair mb-4">Modern Innovation</h2>
+                <p class="text-lg">We blend bio-tech with herbs for premium, sustainable beauty products that glow from within.</p>
+            </div>
+            <div class="reveal-section">
+                <h2 class="text-3xl font-playfair mb-4">Our Philosophy</h2>
+                <p class="text-lg">Beauty is balance. Our founder, inspired by nature, created KIMEKAM to harmonize tradition and tech.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Timeline -->
+    <section class="py-16 px-4 bg-gradient-to-r from-brown-100 to-green-100">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-playfair text-center mb-12">Journey Timeline</h2>
+            <div class="timeline space-y-8">
+                <div class="timeline-item flex items-center">
+                    <div class="w-4 h-4 bg-gold-500 rounded-full mr-4"></div>
+                    <p>2020: Founded with a vision for natural innovation.</p>
+                </div>
+                <div class="timeline-item flex items-center">
+                    <div class="w-4 h-4 bg-gold-500 rounded-full mr-4"></div>
+                    <p>2022: Launched first Ayurvedic-tech serum.</p>
+                </div>
+                <div class="timeline-item flex items-center">
+                    <div class="w-4 h-4 bg-gold-500 rounded-full mr-4"></div>
+                    <p>2023: Expanding globally with eco-friendly packaging.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

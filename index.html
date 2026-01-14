@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KIMEKAM - Ayurvedic Beauty</title>
+    <meta name="description" content="Blending ancient Ayurveda with futuristic technology for natural beauty.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-green-50 to-brown-50 text-gray-800 font-inter">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-green-700 font-playfair">KIMEKAM</a>
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="index.html" class="hover:text-gold-500 transition">Home</a></li>
+                <li><a href="about.html" class="hover:text-gold-500 transition">About</a></li>
+                <li><a href="product.html" class="hover:text-gold-500 transition">Products</a></li>
+                <li><a href="contact.html" class="hover:text-gold-500 transition">Contact</a></li>
+            </ul>
+            <button class="md:hidden" onclick="toggleMenu()">☰</button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white/90 backdrop-blur-md">
+            <ul class="px-4 py-4 space-y-2">
+                <li><a href="index.html" class="block">Home</a></li>
+                <li><a href="about.html" class="block">About</a></li>
+                <li><a href="product.html" class="block">Products</a></li>
+                <li><a href="contact.html" class="block">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-green-200 to-brown-200 opacity-50"></div>
+        <div id="floating-herbs" class="absolute inset-0 pointer-events-none">
+            <!-- Animated floating elements (GSAP-controlled) -->
+            <div class="herb leaf1 absolute top-20 left-10 w-16 h-16 bg-green-300 rounded-full opacity-70"></div>
+            <div class="herb leaf2 absolute top-40 right-20 w-12 h-12 bg-brown-300 rounded-full opacity-60"></div>
+        </div>
+        <div class="text-center z-10 px-4">
+            <h1 class="text-5xl md:text-7xl font-playfair font-bold text-green-800 mb-4">Ancient Wisdom, Futuristic Glow</h1>
+            <p class="text-xl md:text-2xl text-brown-600 mb-8">Discover Ayurvedic beauty that harmonizes nature and innovation.</p>
+            <div class="space-x-4">
+                <a href="product.html" class="bg-gold-500 text-white px-8 py-3 rounded-full hover:bg-gold-600 transition shadow-lg pulse-cta">View Products</a>
+                <a href="about.html" class="border-2 border-green-600 text-green-600 px-8 py-3 rounded-full hover:bg-green-600 hover:text-white transition">About KIMEKAM</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-16 px-4">
+        <h2 class="text-4xl font-playfair text-center mb-12">Featured Products</h2>
+        <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div class="product-card bg-white/70 backdrop-blur-sm rounded-2xl p-6 shadow-lg hover:shadow-xl transition transform hover:scale-105">
+                <img src="assets/images/product1.webp" alt="Herbal Glow Serum" class="w-full h-48 object-cover rounded-lg mb-4" loading="lazy">
+                <h3 class="text-2xl font-playfair mb-2">Herbal Glow Serum</h3>
+                <p class="text-gray-600 mb-4">Nourish your skin with ancient herbs and modern science.</p>
+                <a href="product.html" class="text-gold-500 hover:text-gold-700">Learn More</a>
+            </div>
+            <div class="product-card bg-white/70 backdrop-blur-sm rounded-2xl p-6 shadow-lg hover:shadow-xl transition transform hover:scale-105">
+                <img src="assets/images/product2.webp" alt="Ayurvedic Face Mask" class="w-full h-48 object-cover rounded-lg mb-4" loading="lazy">
+                <h3 class="text-2xl font-playfair mb-2">Ayurvedic Face Mask</h3>
+                <p class="text-gray-600 mb-4">Revitalize with natural ingredients for a radiant complexion.</p>
+                <a href="product.html" class="text-gold-500 hover:text-gold-700">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ayurveda Philosophy -->
+    <section class="py-16 px-4 bg-gradient-to-r from-brown-100 to-green-100">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-playfair mb-8">The Essence of Ayurveda</h2>
+            <p class="text-lg mb-8">Balance your doshas with timeless wisdom, enhanced by cutting-edge formulations for holistic beauty.</p>
+            <div class="flex justify-center space-x-8">
+                <div class="icon animate-bounce">🌿</div>
+                <div class="icon animate-bounce delay-200">✨</div>
+                <div class="icon animate-bounce delay-400">🌱</div>
+            </div>
+        </div>
+    </section>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+/* Custom Tailwind Config */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Font Families */
+.font-playfair { font-family: 'Playfair Display', serif; }
+.font-inter { font-family: 'Inter', sans-serif; }
+
+/* Custom Colors */
+.text-gold-500 { color: #D4AF37; }
+.bg-gold-500 { background-color: #D4AF37; }
+.hover\:bg-gold-600:hover { background-color: #B8860B; }
+.hover\:text-gold-500:hover { color: #D4AF37; }
+.hover\:text-gold-700:hover { color: #B8860B; }
+.from-brown-50 { background: linear-gradient(to bottom right, #F5F5DC, #D2B48C); } /* Approximate earthy brown */
+.to-brown-50 { background: linear-gradient(to bottom right, #D2B48C, #F5F5DC); }
+
+/* Glassmorphism & Neumorphism */
+.backdrop-blur-md { backdrop-filter: blur(10px); }
+.shadow-lg { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); }
+.hover\:shadow-xl:hover { box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); }
+
+/* Animations */
+@keyframes pulse-cta {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+.pulse-cta { animation: pulse-cta 2s infinite; }
+
+@keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
+.shimmer:hover { background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.4), transparent); background-size: 200% 100%; animation: shimmer 1s infinite; }
+
+/* Organic Shapes */
+.product-card { clip-path: polygon(0 0, 100% 0, 100% 85%, 85% 100%, 0 100%); } /* Flowing shape */
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .text-5xl { font-size: 2.5rem; }
+    .text-4xl { font-size: 2rem; }
+}
